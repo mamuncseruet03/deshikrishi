@@ -1,0 +1,51 @@
+{
+  "node": {
+    "603174f8112b1715df7c94affab774ec6372af8ff3": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "createSubdomainAction",
+          "filename": "app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/page": "action-browser"
+      },
+      "filename": "app/actions.ts",
+      "exportedName": "createSubdomainAction"
+    },
+    "00857ca3cfbc0beb60c2582b2b2f88acb58aea27ae": {
+      "workers": {
+        "app/admin/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/mysql.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "getUsers",
+          "filename": "app/mysql.ts"
+        }
+      },
+      "layer": {
+        "app/admin/page": "rsc"
+      },
+      "filename": "app/mysql.ts",
+      "exportedName": "getUsers"
+    },
+    "6019d15abf21fda28c7167022bb91e9e658c80136b": {
+      "workers": {
+        "app/admin/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/mysql.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "deleteSubdomainAction",
+          "filename": "app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/admin/page": "action-browser"
+      },
+      "filename": "app/actions.ts",
+      "exportedName": "deleteSubdomainAction"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "1Q78Q5zWd/yjiZM7/Ua4krHsMS06OxiT5nqBfHq1o+8="
+}

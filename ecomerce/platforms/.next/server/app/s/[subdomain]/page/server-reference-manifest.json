@@ -1,0 +1,20 @@
+{
+  "node": {
+    "00857ca3cfbc0beb60c2582b2b2f88acb58aea27ae": {
+      "workers": {
+        "app/s/[subdomain]/page": {
+          "moduleId": "[project]/.next-internal/server/app/s/[subdomain]/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/mysql.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getUsers",
+          "filename": "app/mysql.ts"
+        }
+      },
+      "layer": {
+        "app/s/[subdomain]/page": "rsc"
+      },
+      "exportedName": "getUsers",
+      "filename": "app/mysql.ts"
+    }
+  },
+  "edge": {}
+}
